@@ -63,13 +63,11 @@ Puedes abrir el archivo `index.html` directamente en tu navegador, aunque alguna
 3.  **Ver Datos**: El panel lateral (o inferior en móviles) actualizará los datos automáticamente.
 4.  **Analizar Gráficas**: Observa la tendencia de temperatura. Usa el selector desplegable para cambiar la segunda gráfica y ver otros datos como lluvia o viento.
 
-## Capturas
-*(Espacio reservado para capturas de pantalla de la entrega)*
 
 ## Notas sobre la API Key
 El proyecto incluye una API Key de OpenWeatherMap con fines educativos y de prueba. En un entorno de producción real, esta clave no debería estar expuesta directamente en el código del cliente.
 
 ## Autor y Curso
-**Autor**: [Tu Nombre o Usuario]
-**Curso**: [Nombre del Curso / Asignatura]
+**Autor**: Zaher.
+**Curso**: Desarrollo Aplicaciones Web | Diseño de interfaces web.
 **Fecha**: Febrero 2026
