@@ -1,0 +1,156 @@
+:root {
+  --primary-color: #007bff;
+  --bg-color: #f8f9fa;
+  --text-color: #333;
+  --card-bg: #ffffff;
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: var(--card-bg);
+  padding: 1rem;
+  box-shadow: var(--shadow);
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  font-size: 1.5rem;
+  color: var(--primary-color);
+}
+
+.api-input-container {
+  display: flex;
+  gap: 0.5rem;
+}
+
+#api-key {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 250px;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+  /* Prevent body scroll, map handles its own */
+}
+
+/* Map Section */
+#map {
+  flex: 2;
+  /* Takes up 2/3 of space on desktop */
+  height: 100%;
+  z-index: 1;
+}
+
+/* Info Panel Section */
+#info-panel {
+  flex: 1;
+  /* Takes up 1/3 of space on desktop */
+  background-color: var(--card-bg);
+  padding: 1.5rem;
+  overflow-y: auto;
+  box-shadow: -2px 0 5px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.weather-card {
+  background: #fff;
+  border-radius: 8px;
+  /* border: 1px solid #eee; */
+}
+
+.weather-card h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: var(--primary-color);
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 0.5rem;
+}
+
+.data-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.data-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.data-item label {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 0.25rem;
+}
+
+.data-item span {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.full-width {
+  grid-column: span 2;
+}
+
+.centered {
+  align-items: center;
+  justify-content: center;
+}
+
+.large-text {
+  font-size: 2rem !important;
+  color: var(--primary-color);
+}
+
+#chart-container {
+  min-height: 200px;
+  background-color: #f9f9f9;
+  border: 1px dashed #ccc;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+
+  #map {
+    flex: 1;
+    min-height: 50vh;
+  }
+
+  #info-panel {
+    flex: 1;
+    min-height: 50vh;
+    /* Allow it to take rest of screen or scroll */
+  }
+}
